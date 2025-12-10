@@ -12,7 +12,7 @@ public class Client {
 	{
 		Scanner sc = new Scanner(System.in);
 		StudentDAoInterface dao = new StudentDao();
-		
+		System.out.println("Started the project");
 		System.out.println("Welcome to Student Management Application");
 		
 		while(true) {
